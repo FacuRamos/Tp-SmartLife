@@ -1,0 +1,19 @@
+@startuml
+
+Persona --> Casa
+Persona o-- Casa
+Persona *-- Casa
+
+class Persona implements Cuerpo{
++nombre:String
+-dni: Integer
+
++getNombreCompleto():String
+}
+
+interface Cuerpo{
+}
+
+class Casa{
+}
+@enduml
